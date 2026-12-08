@@ -51,7 +51,7 @@ header > img {
   width: 6em;
   height: 6em;
   border-radius: 100%;
-  border: rgba(0, 38, 252, 0.667) 2px solid;
+  border: rgba(0, 38, 252, 0.667) 4px solid;
   box-shadow: rgb(28 32 93 / 24%) 0px 2px 8px 0px;
 }
 
